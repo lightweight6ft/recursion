@@ -1,4 +1,4 @@
-// here we knowing that how amny possiblities are there if we decide to clib stairs with either 1 or 2 steps max at a time
+// here we knowing that how any possiblities are there if we decide to climb stairs with either 1 or 2 steps max at a time
 #include <stdio.h>
 int ways(int n){
     if(n==2) return 2;
